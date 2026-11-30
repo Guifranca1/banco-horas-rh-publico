@@ -241,13 +241,5 @@ Para ser transparente sobre o que é fato e o que é potencial:
 - **Produto e comunicação:** painel pensado para quem decide, com PDF e Excel para levar a uma reunião.
 - **Governança:** controle de acesso, menor privilégio e cuidado com dados pessoais.
 
-## Contato
-
-**[SEU NOME]** · [Seu cargo ou título profissional]
-LinkedIn: [link do seu perfil] · E-mail: [seu e-mail profissional]
-
-Quer ver o painel funcionando ou conversar sobre a abordagem? Fale comigo.
-
----
 
 <sub>Projeto realizado em contexto profissional, com autorização para esta divulgação generalizada. Marcas, nomes, números e dados reais foram removidos; as imagens usam dados fictícios.</sub>
